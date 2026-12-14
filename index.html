@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratikraman</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/scene.css">
+    <link rel="stylesheet" href="./assets/css/index.css">
+</head>
+
+<body id="body" class="is-intro">
+
+    <div id="langSelect">
+        <div id="language">
+            <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English">
+                <span>E</span>
+            </label>
+            <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi">
+                <span>H</span>
+            </label>
+            <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati">
+                <span>G</span>
+            </label>
+        </div>
+    </div>
+
+    <img class="page-bg" src="./assets/images/background.png" alt="">
+
+    <div class="main-container">
+        <div class="stage state-intro" id="stage">
+            <img class="stage-spacer" src="./assets/images/stage-spacer.png" alt="">
+
+            <div class="stage-backdrop"></div>
+            <div class="ray ray-1"></div>
+            <div class="ray ray-2"></div>
+            <div class="ray ray-3"></div>
+            <img class="mandala" src="./assets/images/mandala-bg.png" alt="Lotus mandala pattern">
+
+            <button type="button" class="menu-button menu-six" id="btnSix">
+                <img class="menu-blob menu-blob-rest" src="./assets/images/topibox.png" alt="">
+                <img class="menu-blob menu-blob-hover" src="./assets/images/topicboxhover.png" alt="">
+                <img class="menu-deco menu-deco-top" src="./assets/images/deco1.png" alt="Ornament">
+                <span class="menu-label menu-label-six">
+                    <span class="menu-label-main"><span class="english">6 Avashyak</span><span class="hindi">6 आवश्यक</span><span class="gujrati">6 આવશ્યક</span></span>
+                    <span class="menu-label-sub"><span class="english">(essential rituals)</span><span class="hindi"></span><span class="gujrati"></span></span>
+                </span>
+                <img class="menu-deco menu-deco-bottom" src="./assets/images/deco1.png" alt="Ornament">
+            </button>
+
+            <button type="button" class="menu-button menu-exceptions" id="btnExceptions">
+                <img class="menu-blob menu-blob-rest" src="./assets/images/topibox.png" alt="">
+                <img class="menu-blob menu-blob-hover" src="./assets/images/topicboxhover.png" alt="">
+                <img class="menu-deco menu-deco-top" src="./assets/images/deco1.png" alt="Ornament">
+                <span class="menu-label menu-label-exceptions">
+                    <span class="menu-label-line"><span class="english">Few</span><span class="hindi">कुछ</span><span class="gujrati">થોડા</span></span>
+                    <span class="menu-label-line"><span class="english">Exceptions</span><span class="hindi">अपवाद</span><span class="gujrati">અપવાદો</span></span>
+                </span>
+                <img class="menu-deco menu-deco-bottom" src="./assets/images/deco1.png" alt="Ornament">
+            </button>
+
+            <img class="character" src="./assets/images/character.png" alt="Pratikraman guide character">
+
+            <a class="back-btn" id="btnBack" href="index.html" aria-label="Back to home">
+                <img class="back-btn-fill" src="./assets/images/home.png" alt="Home">
+            </a>
+
+            <button type="button" class="menu-button menu-part1" id="btnPart1">
+                <img class="menu-blob menu-blob-rest" src="./assets/images/topibox.png" alt="">
+                <img class="menu-blob menu-blob-hover" src="./assets/images/topicboxhover.png" alt="">
+                <img class="menu-deco menu-deco-top" src="./assets/images/deco1.png" alt="Ornament">
+                <span class="menu-label menu-label-part"><span class="english">Part 1</span><span class="hindi">भाग 1</span><span class="gujrati">ભાગ 1</span></span>
+                <img class="menu-deco menu-deco-bottom" src="./assets/images/deco1.png" alt="Ornament">
+            </button>
+
+            <button type="button" class="menu-button menu-part2" id="btnPart2">
+                <img class="menu-blob menu-blob-rest" src="./assets/images/topibox.png" alt="">
+                <img class="menu-blob menu-blob-hover" src="./assets/images/topicboxhover.png" alt="">
+                <img class="menu-deco menu-deco-top" src="./assets/images/deco1.png" alt="Ornament">
+                <span class="menu-label menu-label-part"><span class="english">Part 2</span><span class="hindi">भाग २</span><span class="gujrati">ભાગ ૨</span></span>
+                <img class="menu-deco menu-deco-bottom" src="./assets/images/deco1.png" alt="Ornament">
+            </button>
+
+        <a class="topic-button topic-1" href="define-1.html" data-topic="1">
+            <span class="topic-pill"><span class="topic-line"><span class="english">1. What is</span><span class="hindi">1. प्रतिक्रमण</span><span class="gujrati">1. પ્રતિક્રમણ</span></span><span class="topic-line"><span class="english">Pratikraman ?</span><span class="hindi">क्या है?</span><span class="gujrati">શું છે?</span></span></span>
+        </a>
+        <a class="topic-button topic-2" href="define-2.html" data-topic="2">
+            <span class="topic-pill"><span class="topic-line topic-line-numbered"><span class="topic-text"><span class="topic-number">2.</span><span class="english">What practices are</span><span class="hindi">प्रतिक्रमण में कौन-कौन</span><span class="gujrati">પ્રતિક્રમણમાં કઈ</span></span></span><span class="topic-line"><span class="english">involved in Pratikaman ?</span><span class="hindi">सी विधियाँ शामिल हैं?</span><span class="gujrati">કઈ વિધિઓ સામેલ છે?</span></span></span>
+        </a>
+        <a class="topic-button topic-3" href="define-3.html" data-topic="3">
+            <span class="topic-pill"><span class="topic-line topic-line-numbered"><span class="topic-text"><span class="topic-number">3.</span><span class="english">Why should we</span><span class="hindi">हमें प्रतिक्रमण</span><span class="gujrati">આપણે પ્રતિક્રમણ શા</span></span></span><span class="topic-line"><span class="english">do Pratikraman?</span><span class="hindi">क्यों करना चाहिए?</span><span class="gujrati">માટે કરવું જોઈએ?</span></span></span>
+        </a>
+        <a class="topic-button topic-4" href="define-4.html" data-topic="4">
+            <span class="topic-pill"><span class="topic-line topic-line-numbered"><span class="topic-text"><span class="topic-number">4.</span><span class="english">When should we</span><span class="hindi">प्रतिक्रमण कब</span><span class="gujrati">પ્રતિક્રમણ ક્યારે</span></span></span><span class="topic-line"><span class="english">do Pratikraman?</span><span class="hindi">करना चाहिए?</span><span class="gujrati">કરવું જોઈએ?</span></span></span>
+        </a>
+        <a class="topic-button topic-5" href="define-5.html" data-topic="5">
+            <span class="topic-pill"><span class="topic-line topic-line-numbered"><span class="topic-text"><span class="topic-number">5.</span><span class="english">Where should we</span><span class="hindi">प्रतिक्रमण कहाँ</span><span class="gujrati">પ્રતિક્રમણ ક્યાં</span></span></span><span class="topic-line"><span class="english">do Pratikraman ?</span><span class="hindi">करना चाहिए?</span><span class="gujrati">કરવું જોઈએ ?</span></span></span>
+        </a>
+        <a class="topic-button topic-6" href="define-6.html" data-topic="6">
+            <span class="topic-pill"><span class="topic-line topic-line-numbered"><span class="topic-text"><span class="topic-number">6.</span><span class="english">Who should do</span><span class="hindi">प्रतिक्रमण कौन</span><span class="gujrati">પ્રતિક્રમણ</span></span></span><span class="topic-line"><span class="english">perform Pratikraman ?</span><span class="hindi">कर सकता है?</span><span class="gujrati">કોણ કરી શકે?</span></span></span>
+        </a>
+        <a class="topic-button topic-7" href="define-7.html" data-topic="7">
+            <span class="topic-pill"><span class="topic-line topic-line-numbered"><span class="topic-text"><span class="topic-number">7.</span><span class="english">How to do perform</span><span class="hindi">प्रतिक्रमण</span><span class="gujrati">પ્રતિક્રમણ કેવી</span></span></span><span class="topic-line"><span class="english">Pratikraman ?</span><span class="hindi">कैसे करें?</span><span class="gujrati">રીતે કરવું ?</span></span></span>
+        </a>
+
+        <a class="pointer-button pointer-1" href="essential-1.html" data-essential="1">
+            <span class="pointer-pill"><span class="pointer-text"><span class="pointer-number">1.</span><span class="english">Samayik</span><span class="hindi">सामायिक</span><span class="gujrati">સામાયિક</span></span></span>
+        </a>
+        <a class="pointer-button pointer-2" href="essential-2.html" data-essential="2">
+            <span class="pointer-pill"><span class="pointer-text"><span class="pointer-number">2.</span><span class="english">Chaturvinshati</span><span class="hindi">चतुर्विंशति</span><span class="gujrati">ચતુર્વિંશતિ</span></span></span>
+        </a>
+        <a class="pointer-button pointer-3" href="essential-3.html" data-essential="3">
+            <span class="pointer-pill"><span class="pointer-text"><span class="pointer-number">3.</span><span class="english">Vandan</span><span class="hindi">वंदन</span><span class="gujrati">વંદન</span></span></span>
+        </a>
+        <a class="pointer-button pointer-4" href="essential-4.html" data-essential="4">
+            <span class="pointer-pill"><span class="pointer-text"><span class="pointer-number">4.</span><span class="english">Pratikraman</span><span class="hindi">प्रतिक्रमण</span><span class="gujrati">પ્રતિક્રમણ</span></span></span>
+        </a>
+        <a class="pointer-button pointer-5" href="essential-5.html" data-essential="5">
+            <span class="pointer-pill"><span class="pointer-text"><span class="pointer-number">5.</span><span class="english">Kaussagg</span><span class="hindi">काउस्सग्ग</span><span class="gujrati">કાઉસ્સગ્ગ</span></span></span>
+        </a>
+        <a class="pointer-button pointer-6" href="essential-6.html" data-essential="6">
+            <span class="pointer-pill"><span class="pointer-text"><span class="pointer-number">6.</span><span class="english">Pachchhakkhan</span><span class="hindi">पच्चक्खाण</span><span class="gujrati">પચ્ચક્ખાણ</span></span></span>
+        </a>
+
+            <div class="header-pill"></div>
+            <div class="header-window" data-state="intro">
+                    <p class="header-item header-item-part2"><span class="english">Pratikraman - Part 2</span><span class="hindi">प्रतिक्रमण - भाग २</span><span class="gujrati">પ્રતિકમણ - ભાગ ૨</span></p>
+                    <p class="header-item header-item-title"><span class="english">Pratikraman</span><span class="hindi">प्रतिक्रमण</span><span class="gujrati">પ્રતિક્રમણ</span></p>
+                    <p class="header-item header-item-part1"><span class="english">Pratikraman - part 1</span><span class="hindi">प्रतिक्रमण - भाग 1</span><span class="gujrati">પ્રતિક્રમણ - ભાગ 1</span></p>
+                    <p class="header-item header-item-topic header-item-topic-1"><span class="header-line"><span class="english">1. What is Pratikraman ?</span><span class="hindi">1. प्रतिक्रमण क्या है?</span><span class="gujrati">1. પ્રતિક્રમણ શું છે?</span></span></p>
+                    <p class="header-item header-item-topic header-item-topic-2"><span class="header-line"><span class="english">2. What practices are involved in Pratikaman ?</span><span class="hindi">2. प्रतिक्रमण में कौन-कौन सी विधियाँ शामिल हैं?</span><span class="gujrati">2. પ્રતિક્રમણમાં કઈ કઈ વિધિઓ સામેલ છે?</span></span></p>
+                    <p class="header-item header-item-topic header-item-topic-3"><span class="header-line"><span class="english">3. Why should we do Pratikraman?</span><span class="hindi">3. हमें प्रतिक्रमण क्यों करना चाहिए?</span><span class="gujrati">3. આપણે પ્રતિક્રમણ શા માટે કરવું જોઈએ?</span></span></p>
+                    <p class="header-item header-item-topic header-item-topic-4"><span class="header-line"><span class="english">4. When should we</span><span class="hindi">4. प्रतिक्रमण कब</span><span class="gujrati">4. પ્રતિક્રમણ ક્યારે</span></span><span class="header-line"><span class="english">do Pratikraman?</span><span class="hindi">करना चाहिए?</span><span class="gujrati">કરવું જોઈએ?</span></span></p>
+                    <p class="header-item header-item-topic header-item-topic-5"><span class="header-line"><span class="english">5. Where should we do Pratikraman ?</span><span class="hindi">5. प्रतिक्रमण कहाँ करना चाहिए?</span><span class="gujrati">5. પ્રતિક્રમણ ક્યાં કરવું જોઈએ ?</span></span></p>
+                    <p class="header-item header-item-topic header-item-topic-6"><span class="header-line"><span class="english">6. Who should do perform Pratikraman ?</span><span class="hindi">6. प्रतिक्रमण कौन कर सकता है?</span><span class="gujrati">6. પ્રતિક્રમણ કોણ કરી શકે?</span></span></p>
+                    <p class="header-item header-item-topic header-item-topic-7"><span class="header-line"><span class="english">7. How to do perform Pratikraman ?</span><span class="hindi">7. प्रतिक्रमण कैसे करें?</span><span class="gujrati">7. પ્રતિક્રમણ કેવી રીતે કરવું ?</span></span></p>
+                    <p class="header-item header-item-split header-item-six"><span class="header-main"><span class="english">6 Avashyak (essential rituals)</span><span class="hindi">6 आवश्यक</span><span class="gujrati">6 આવશ્યક</span></span><span class="header-sub"><span class="english">Pratikraman involves performing 6 Avashyak (rituals) daily.</span><span class="hindi">प्रतिक्रमण में प्रतिदिन 6 आवश्यक (धार्मिक विधियाँ) की जाती हैं।</span><span class="gujrati">પ્રતિક્રમણમાં દરરોજ 6 આવશ્યક ધાર્મિક વિધિઓ કરવામાં આવે છે</span></span></p>
+                    <p class="header-item header-item-split header-item-exceptions"><span class="header-main"><span class="english">Few Exceptions</span><span class="hindi">कुछ अपवाद</span><span class="gujrati">થોડા અપવાદો</span></span><span class="header-sub"><span class="english">On the day preceding Pakshik, Chaumasi and Samvatsari Pratikraman, Manglik Pratikraman is performed instead of Devsi Pratikraman.</span><span class="hindi">पाक्षिक, चौमासी और संवत्सरी प्रतिक्रमण के एक दिन पूर्व, देवसी प्रतिक्रमण की जगह के स्थान पर मांगलिक प्रतिक्रमण किया जाता है।</span><span class="gujrati">પાક્ષિક, ચૌમાસી અને સંવત્સરી પ્રતિક્રમણના એક દિવસ પહેલા આગલા દિવસે દેવસી પ્રતિક્રમણની જગ્યાએ માંગલિક પ્રતિક્રમણ કરવામાં આવે છે.</span></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/index.js"></script>
+</body>
+
+</html>

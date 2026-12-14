@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratikraman — Pranam</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/scene.css">
+    <link rel="stylesheet" href="./assets/css/define.css">
+    <link rel="stylesheet" href="./assets/css/pranam.css">
+</head>
+<body id="body">
+    <div id="langSelect">
+        <div id="language">
+            <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English">
+                <span>E</span>
+            </label>
+            <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi">
+                <span>H</span>
+            </label>
+            <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati">
+                <span>G</span>
+            </label>
+        </div>
+    </div>
+    <img class="page-bg" src="./assets/images/background.png" alt="">
+    <div class="main-container">
+        <div class="stage" id="stage">
+            <img class="stage-spacer" src="./assets/images/stage-spacer.png" alt="">
+            <div class="stage-backdrop"></div>
+            <div class="ray ray-1"></div>
+            <div class="ray ray-2"></div>
+            <div class="ray ray-3"></div>
+            <a class="back-btn" id="btnBack" href="exceptions.html" aria-label="Back to Few Exceptions">
+                <img class="back-btn-fill" src="./assets/images/home.png" alt="Back">
+            </a>
+            <div class="stage-item pranam-card"><img src="./assets/images/pranam-card.png" alt="Decorative purple card"></div>
+            <div class="stage-item pranam-disc"></div>
+            <div class="stage-item pranam-ring"></div>
+            <div class="stage-item pranam-video">
+                <img class="pranam-video-sizer" src="./assets/images/pranam-video-sizer.png" alt="">
+                <video src="./assets/videos/pranam.mp4" preload="auto" autoplay muted loop playsinline></video>
+            </div>
+            <h1 class="stage-item pranam-title"><span class="english">Pranam</span><span class="hindi">प्रणाम</span><span class="gujrati">પ્રણામ</span></h1>
+            <a class="stage-item home-pill" href="index.html">
+                <img src="./assets/images/pranam-home.png" alt="Home">
+                <span class="home-pill-label"><span class="english">HOME</span><span class="hindi">होम</span><span class="gujrati">હોમ</span></span>
+            </a>
+        </div>
+    </div>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/pranam.js"></script>
+</body>
+</html>

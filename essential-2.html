@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratikraman — 2. Chaturvinshati - Stav</title>
+    <link rel="stylesheet" href="./assets/plugins/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/scene.css">
+    <link rel="stylesheet" href="./assets/css/define.css">
+    <link rel="stylesheet" href="./assets/css/part2.css">
+</head>
+
+<body id="body" class="is-entering">
+
+    <div id="langSelect">
+        <div id="language">
+            <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English">
+                <span>E</span>
+            </label>
+            <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi">
+                <span>H</span>
+            </label>
+            <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati">
+                <span>G</span>
+            </label>
+        </div>
+    </div>
+
+    <img class="page-bg" src="./assets/images/background.png" alt="">
+
+    <div class="main-container">
+        <div class="stage page-essential" id="stage" data-slides="2">
+            <img class="stage-spacer" src="./assets/images/stage-spacer.png" alt="">
+
+            <div class="stage-backdrop"></div>
+            <div class="ray ray-1"></div>
+            <div class="ray ray-2"></div>
+            <div class="ray ray-3"></div>
+
+            <svg class="clip-defs" width="0" height="0" aria-hidden="true" focusable="false">
+                <defs>
+                    <clipPath id="sliderClip" clipPathUnits="objectBoundingBox">
+                        <path transform="scale(0.0011494 0.0017857)" d="M732.15 495.733C732.15 495.733 732.249 495.733 732.299 495.733C770.229 495.733 800.911 459.569 800.911 414.984C800.911 404.977 799.273 395.416 796.443 386.548C831.643 366.832 855.97 324.624 855.97 275.679C855.97 226.735 831.643 184.527 796.443 164.81C799.273 155.943 800.911 146.382 800.911 136.375C800.911 91.7894 770.18 55.6257 732.299 55.6257C732.299 55.6257 732.199 55.6257 732.15 55.6257C730.909 30.212 712.986 10 691.042 10H178.978C157.034 10 139.111 30.212 137.821 55.6753C137.821 55.6753 137.721 55.6753 137.672 55.6753C99.7411 55.6753 69.059 91.839 69.059 136.424C69.059 146.431 70.6973 155.992 73.5272 164.86C38.3272 184.527 14 226.784 14 275.679C14 324.575 38.3272 366.832 73.5272 386.548C70.6973 395.416 69.059 404.977 69.059 414.984C69.059 459.569 99.7907 495.733 137.672 495.733C137.672 495.733 137.771 495.733 137.821 495.733C139.111 521.196 156.985 541.408 178.978 541.408H690.992C712.936 541.408 730.859 521.196 732.15 495.733Z"/>
+                    </clipPath>
+                </defs>
+            </svg>
+
+            <img class="slider-frame" src="./assets/images/visualcontainer.svg" alt="Slider frame">
+
+            <button type="button" class="slider-arrow slider-arrow-prev" aria-label="Previous slide">
+                <img src="./assets/images/prev.png" alt="Previous">
+            </button>
+            <button type="button" class="slider-arrow slider-arrow-next" aria-label="Next slide">
+                <img src="./assets/images/next.png" alt="Next">
+            </button>
+
+            <div class="header-pill"></div>
+            <div class="header-window" data-state="e2">
+                    <p class="header-item header-item-part2"><span class="english">Pratikraman - Part 2</span><span class="hindi">प्रतिक्रमण - भाग २</span><span class="gujrati">પ્રતિકમણ - ભાગ ૨</span></p>
+                    <p class="header-item header-item-title"><span class="english">Pratikraman</span><span class="hindi">प्रतिक्रमण</span><span class="gujrati">પ્રતિક્રમણ</span></p>
+                    <p class="header-item header-item-part1"><span class="english">Pratikraman - part 1</span><span class="hindi">प्रतिक्रमण - भाग 1</span><span class="gujrati">પ્રતિક્રમણ - ભાગ 1</span></p>
+                    <p class="header-item header-item-split header-item-six"><span class="header-main"><span class="english">6 Avashyak (essential rituals)</span><span class="hindi">6 आवश्यक</span><span class="gujrati">6 આવશ્યક</span></span><span class="header-sub"><span class="english">Pratikraman involves performing 6 Avashyak (rituals) daily.</span><span class="hindi">प्रतिक्रमण में प्रतिदिन 6 आवश्यक (धार्मिक विधियाँ) की जाती हैं।</span><span class="gujrati">પ્રતિક્રમણમાં દરરોજ 6 આવશ્યક ધાર્મિક વિધિઓ કરવામાં આવે છે</span></span></p>
+                    <p class="header-item header-item-split header-item-exceptions"><span class="header-main"><span class="english">Few Exceptions</span><span class="hindi">कुछ अपवाद</span><span class="gujrati">થોડા અપવાદો</span></span><span class="header-sub"><span class="english">On the day preceding Pakshik, Chaumasi and Samvatsari Pratikraman, Manglik Pratikraman is performed instead of Devsi Pratikraman.</span><span class="hindi">पाक्षिक, चौमासी और संवत्सरी प्रतिक्रमण के एक दिन पूर्व, देवसी प्रतिक्रमण के स्थान पर मांगलिक प्रतिक्रमण किया जाता है।</span><span class="gujrati">પાક્ષિક, ચૌમાસી અને સંવત્સરી પ્રતિક્રમણના આગલા દિવસે દેવસી પ્રતિક્રમણની જગ્યાએ માંગલિક પ્રતિક્રમણ કરવામાં આવે છે.</span></span></p>
+                    <p class="header-item header-item-essential header-item-essential-1"><span class="english">1. Samayik</span><span class="hindi">1. सामायिक</span><span class="gujrati">1. સામાયિક</span></p>
+                    <p class="header-item header-item-essential header-item-essential-2"><span class="english">2. Chaturvinshati - Stav</span><span class="hindi">2. चतुर्विंशति - स्तव</span><span class="gujrati">2. ચતુર્વિંશતિ – સ્તવ</span></p>
+                    <p class="header-item header-item-essential header-item-essential-3"><span class="english">3. Vandan</span><span class="hindi">3. वंदन</span><span class="gujrati">3. વંદન</span></p>
+                    <p class="header-item header-item-essential header-item-essential-4"><span class="english">4. Pratikraman</span><span class="hindi">4. प्रतिक्रमण</span><span class="gujrati">4. પ્રતિક્રમણ</span></p>
+                    <p class="header-item header-item-essential header-item-essential-5"><span class="english">5. Kaussagg</span><span class="hindi">5. काउस्सग्ग</span><span class="gujrati">5. કાઉસ્સગ્ગ</span></p>
+                    <p class="header-item header-item-essential header-item-essential-6"><span class="english">6. Pachchhakkhan</span><span class="hindi">6. पच्चक्खाण</span><span class="gujrati">6. પચ્ચક્ખાણ</span></p>
+            </div>
+
+            <div class="info-bar"></div>
+            <div class="info-window" data-current="1">
+                    <p class="info-message info-message-1"><span class="english">Praying to the 24 Tirthankars and appreciating their qualities through the Logassa Sutra is Chaturvinshati-Stav.</span><span class="hindi">लोगस्स सूत्र के माध्यम से 24 तीर्थंकरों की प्रार्थना और गुणों की प्रशंसा करना चतुर्विंशति स्तव है।</span><span class="gujrati">ચતુર્વિંશતિ-સ્તવ એટલે લોગસ્સ સૂત્ર દ્વારા 24 તીર્થંકરોની પ્રાર્થના કરવી અને તેમના ગુણોની પ્રશંસા કરવી.</span></p>
+                    <p class="info-message info-message-2"><span class="english">Praising the qualities of Tirthankars subdues our passions</span><span class="hindi">तीर्थंकरों के गुणों की प्रशंसा करने से हमारे कषाय शांत हो जाते हैं।</span><span class="gujrati">તીર્થંકરોના ગુણોની પ્રશંસા કરવાથી આપણામાં રહેલ કષાયો શાંત થાય છે.</span></p>
+            </div>
+
+            <nav class="topic-menu" aria-label="6 Avashyak">
+        <a class="menu-item menu-item-1" href="essential-1.html">
+            <span class="menu-pill">
+                <span class="menu-number"><span class="menu-digit">1</span></span>
+                <span class="menu-label"><span class="english">Samayik</span><span class="hindi">सामायिक</span><span class="gujrati">સામાયિક</span></span>
+            </span>
+        </a>
+        <a class="menu-item menu-item-2 is-current" href="essential-2.html" aria-current="page">
+            <span class="menu-pill">
+                <span class="menu-number"><span class="menu-digit">2</span></span>
+                <span class="menu-label"><span class="english">Chaturvinshati - Stav</span><span class="hindi">चतुर्विंशति - स्तव</span><span class="gujrati">ચતુર્વિંશતિ – સ્તવ</span></span>
+            </span>
+        </a>
+        <a class="menu-item menu-item-3" href="essential-3.html">
+            <span class="menu-pill">
+                <span class="menu-number"><span class="menu-digit">3</span></span>
+                <span class="menu-label"><span class="english">Vandan</span><span class="hindi">वंदन</span><span class="gujrati">વંદન</span></span>
+            </span>
+        </a>
+        <a class="menu-item menu-item-4" href="essential-4.html">
+            <span class="menu-pill">
+                <span class="menu-number"><span class="menu-digit">4</span></span>
+                <span class="menu-label"><span class="english">Pratikraman</span><span class="hindi">प्रतिक्रमण</span><span class="gujrati">પ્રતિક્રમણ</span></span>
+            </span>
+        </a>
+        <a class="menu-item menu-item-5" href="essential-5.html">
+            <span class="menu-pill">
+                <span class="menu-number"><span class="menu-digit">5</span></span>
+                <span class="menu-label"><span class="english">Kaussagg</span><span class="hindi">काउस्सग्ग</span><span class="gujrati">કાઉસ્સગ્ગ</span></span>
+            </span>
+        </a>
+        <a class="menu-item menu-item-6" href="essential-6.html">
+            <span class="menu-pill">
+                <span class="menu-number"><span class="menu-digit">6</span></span>
+                <span class="menu-label"><span class="english">Pachchhakkhan</span><span class="hindi">पच्चक्खाण</span><span class="gujrati">પચ્ચક્ખાણ</span></span>
+            </span>
+        </a>
+            </nav>
+
+            <a class="back-btn" id="btnBack" href="index.html#six" aria-label="Back to 6 Avashyak">
+                <img class="back-btn-fill" src="./assets/images/home.png" alt="Home">
+            </a>
+
+            <div class="slider-window slider-window-fit">
+                <div class="swiper slider-swiper">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide slider-slide"><img class="slide-image" src="./assets/images/part2/sub1/2/1.png" alt="Slide 1 of 2: 2. Chaturvinshati - Stav"></div>
+                    <div class="swiper-slide slider-slide"><img class="slide-image" src="./assets/images/part2/sub1/2/2.png" alt="Slide 2 of 2: 2. Chaturvinshati - Stav"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/plugins/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/define.js"></script>
+</body>
+
+</html>

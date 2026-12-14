@@ -1,0 +1,36 @@
+/* Part 2 slider pages — essential-1..6.html (6 Avashyak) and exceptions.html (Few Exceptions) */
+
+.page-essential .slider-frame,
+.page-essential .slider-window {
+    left: 26.5995vw;
+}
+
+.page-exceptions .slider-frame,
+.page-exceptions .slider-window {
+    left: 27.3635vw;
+    top: 13.299vw;
+}
+
+.page-essential .menu-item-1 {
+    top: 17.4948vw;
+}
+
+.page-essential .menu-item-2 {
+    top: 21.3281vw;
+}
+
+.page-essential .menu-item-3 {
+    top: 25.1615vw;
+}
+
+.page-essential .menu-item-4 {
+    top: 28.9948vw;
+}
+
+.page-essential .menu-item-5 {
+    top: 32.8281vw;
+}
+
+.page-essential .menu-item-6 {
+    top: 36.6615vw;
+}
