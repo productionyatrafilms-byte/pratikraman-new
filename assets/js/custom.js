@@ -117,7 +117,7 @@ $(document).on("click", ".menu-item", function (event) {
 });
 
 // Arrow to the Pranam page: topic sound, then open the page.
-$(document).on("click", ".pranam-link", function (event) {
+$(document).on("click", ".pranam-link, .slide-link", function (event) {
     var href = this.getAttribute("href");
     if (event.isDefaultPrevented() || !href || event.ctrlKey || event.metaKey || event.shiftKey) { return; }
     event.preventDefault();

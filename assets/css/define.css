@@ -89,7 +89,13 @@
 .slide-image {
     width: 100%;
     height: auto;
+    aspect-ratio: 850 / 540;
+    object-fit: cover;
     display: block;
+}
+
+.slide-wide {
+    aspect-ratio: 1376 / 768;
 }
 
 .slider-window-fit {
@@ -451,4 +457,38 @@
     50% {
         transform: scale(1);
     }
+}
+
+/* ---------- Button to the next section (last slide of define-7 and essential-6) ---------- */
+
+.slide-link {
+    position: absolute;
+    left: 77vw;
+    top: 26.9vw;
+    padding: 0.9vw 1.6vw;
+    border: 0.2vw solid #fff;
+    border-radius: 3vw;
+    background: #a259ff;
+    box-shadow: 0 0.3vw 0.8vw rgba(0, 0, 0, 0.25);
+    font-family: "Baloo 2", sans-serif;
+    font-weight: 700;
+    font-size: 1.5vw;
+    line-height: 2.1vw;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+    z-index: 6;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.slide-link span {
+    color: #fff;
+}
+
+.slide-link.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+    animation: pranam-pop 1.2s ease-in-out infinite;
 }

@@ -9,10 +9,30 @@
     }, 60);
 
     // exceptions.html: the arrow to the Pranam page appears on the last slide only
-    var $pranamLink = $(".pranam-link");
+    var $pranamLink = $(".pranam-link, .slide-link");
 
     function showPranamLink(swiper) {
         $pranamLink.toggleClass("is-visible", swiper.isEnd);
+    }
+
+    // only the video on screen loads and plays
+    function playActiveVideo(swiper) {
+        $(swiper.slides).each(function (index, slide) {
+            var video = slide.querySelector("video");
+            if (!video) {
+                return;
+            }
+            if (index === swiper.activeIndex) {
+                video.preload = "auto";
+                var playing = video.play();
+                if (playing && playing.catch) {
+                    playing.catch(function () {});
+                }
+            } else {
+                video.pause();
+                video.preload = "none";
+            }
+        });
     }
 
     if (slideCount > 0) {
@@ -39,11 +59,13 @@
                 slideChange: function () {
                     playSound(swiperAudio);
                     showPranamLink(this);
+                    playActiveVideo(this);
                     $info.attr("data-current", this.activeIndex + 1);
                 }
             }
         });
         showPranamLink(slider);
+        playActiveVideo(slider);
     }
 
 })(jQuery);

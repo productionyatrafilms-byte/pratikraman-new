@@ -13,30 +13,30 @@ var sidenav = {
   2: {
     en: "What practices are involved in Pratikaman ?",
     hi: "प्रतिक्रमण में कौन-कौन सी विधियाँ शामिल हैं?",
-    gj: "પ્રતિક્રમણમાં કઈ કઈ વિધિઓ સામેલ છે?",
+    gj: "પ્રતિક્રમણમાં કઈ - કઈ વિધિઓ સામેલ છે?",
   },
   3: {
-    en: "Why should we do Pratikraman?",
+    en: "Why should we perform Pratikraman?",
     hi: "हमें प्रतिक्रमण क्यों करना चाहिए?",
     gj: "આપણે પ્રતિક્રમણ શા માટે કરવું જોઈએ?",
   },
   4: {
-    en: "When should we do Pratikraman?",
+    en: "When should we perform Pratikraman?",
     hi: "प्रतिक्रमण कब करना चाहिए?",
     gj: "પ્રતિક્રમણ ક્યારે કરવું જોઈએ?",
   },
   5: {
-    en: "Where should we do Pratikraman ?",
+    en: "Where should we perform Pratikraman ?",
     hi: "प्रतिक्रमण कहाँ करना चाहिए?",
     gj: "પ્રતિક્રમણ ક્યાં કરવું જોઈએ ?",
   },
   6: {
-    en: "Who should do perform Pratikraman ?",
+    en: "Who should perform Pratikraman?",
     hi: "प्रतिक्रमण कौन कर सकता है?",
     gj: "પ્રતિક્રમણ કોણ કરી શકે?",
   },
   7: {
-    en: "How to do perform Pratikraman ?",
+    en: "How should we perform Pratikraman?",
     hi: "प्रतिक्रमण कैसे करें?",
     gj: "પ્રતિક્રમણ કેવી રીતે કરવું ?",
   },
@@ -59,12 +59,12 @@ var essentialSidenav = {
 /* index.html */
 var indexPage = {
   homeTitle: { en: "Pratikraman", hi: "प्रतिक्रमण", gj: "પ્રતિક્રમણ" },
-  part1Button: { en: "Part 1", hi: "भाग 1", gj: "ભાગ 1" },
+  part1Button: { en: "Part 1", hi: "भाग १", gj: "ભાગ ૧" },
   part2Button: { en: "Part 2", hi: "भाग २", gj: "ભાગ ૨" },
   part1: {
     en: "Pratikraman - part 1",
-    hi: "प्रतिक्रमण - भाग 1",
-    gj: "પ્રતિક્રમણ - ભાગ 1",
+    hi: "प्रतिक्रमण - भाग ૧",
+    gj: "પ્રતિક્રમણ - ભાગ ૧",
   },
   part2: {
     en: "Pratikraman - Part 2",
@@ -80,8 +80,8 @@ var indexPage = {
   exceptions: { en: "Few Exceptions", hi: "कुछ अपवाद", gj: "થોડા અપવાદો" },
   exceptionsSub: {
     en: "On the day preceding Pakshik, Chaumasi and Samvatsari Pratikraman, Manglik Pratikraman is performed instead of Devsi Pratikraman.",
-    hi: "पाक्षिक, चौमासी और संवत्सरी प्रतिक्रमण के एक दिन पूर्व, देवसी प्रतिक्रमण की जगह के स्थान पर मांगलिक प्रतिक्रमण किया जाता है।",
-    gj: "પાક્ષિક, ચૌમાસી અને સંવત્સરી પ્રતિક્રમણના એક દિવસ પહેલા આગલા દિવસે દેવસી પ્રતિક્રમણની જગ્યાએ માંગલિક પ્રતિક્રમણ કરવામાં આવે છે.",
+    hi: "पाक्षिक, चौमासी और संवत्सरी प्रतिक्रमण के एक दिन पूर्व, देवसी प्रतिक्रमण के स्थान पर मांगलिक प्रतिक्रमण किया जाता है।",
+    gj: "પાક્ષિક, ચૌમાસી અને સંવત્સરી પ્રતિક્રમણના આગલા દિવસે દેવસી પ્રતિક્રમણની જગ્યાએ માંગલિક પ્રતિક્રમણ કરવામાં આવે છે.",
   },
   topics: {
     1: {
@@ -92,30 +92,30 @@ var indexPage = {
     2: {
       en: "What practices are involved in Pratikaman ?",
       hi: "प्रतिक्रमण में कौन-कौन सी विधियाँ शामिल हैं?",
-      gj: "પ્રતિક્રમણમાં કઈ કઈ વિધિઓ સામેલ છે?",
+      gj: "પ્રતિક્રમણમાં કઈ - કઈ વિધિઓ સામેલ છે?",
     },
     3: {
-      en: "Why should we do Pratikraman?",
+      en: "Why should we perform Pratikraman?",
       hi: "हमें प्रतिक्रमण क्यों करना चाहिए?",
       gj: "આપણે પ્રતિક્રમણ શા માટે કરવું જોઈએ?",
     },
     4: {
-      en: "When should we do Pratikraman?",
+      en: "When should we perform Pratikraman?",
       hi: "प्रतिक्रमण कब करना चाहिए?",
       gj: "પ્રતિક્રમણ ક્યારે કરવું જોઈએ?",
     },
     5: {
-      en: "Where should we do Pratikraman ?",
+      en: "Where should we perform Pratikraman ?",
       hi: "प्रतिक्रमण कहाँ करना चाहिए?",
       gj: "પ્રતિક્રમણ ક્યાં કરવું જોઈએ ?",
     },
     6: {
-      en: "Who should do perform Pratikraman ?",
+      en: "Who should perform Pratikraman ?",
       hi: "प्रतिक्रमण कौन कर सकता है?",
       gj: "પ્રતિક્રમણ કોણ કરી શકે?",
     },
     7: {
-      en: "How to do perform Pratikraman ?",
+      en: "How should we perform Pratikraman?",
       hi: "प्रतिक्रमण कैसे करें?",
       gj: "પ્રતિક્રમણ કેવી રીતે કરવું ?",
     },
@@ -180,16 +180,16 @@ var define2 = {
   title: {
     en: "What practices are involved in Pratikaman ?",
     hi: "प्रतिक्रमण में कौन-कौन सी विधियाँ शामिल हैं?",
-    gj: "પ્રતિક્રમણમાં કઈ કઈ વિધિઓ સામેલ છે?",
+    gj: "પ્રતિક્રમણમાં કઈ - કઈ વિધિઓ સામેલ છે?",
   },
   slides: {
     1: {
-      en: "Alochna: It means confessing our wrongdoings to our Guru exactly as they happened, without any fear or hesitation.",
-      hi: "आलोचना: इसका अर्थ है अपने गुरु के सामने किसी गलत काम को ठीक वैसे ही स्वीकार करना, जैसे वह हुआ था, बिना किसी डर या संकोच के।",
-      gj: "આલોચના: તેનો અર્થ છે આપણા ગુરુ સમક્ષ, કોઈપણ ભય કે સંકોચ વિના, આપણે જે ખોટું કૃત્ય કર્યું હોય તેની જેવી રીતે ઘટના બની હોય તેવી જ રીતે કબૂલાત કરવી.",
+      en: "Alochna : It means confessing our wrongdoings to our Guru exactly as they happened, without any fear or hesitation.",
+      hi: "आलोचना : इसका अर्थ है अपने गुरु के सामने किसी गलत काम को ठीक वैसे ही स्वीकार करना, जैसे वह हुआ था, बिना किसी डर या संकोच के।",
+      gj: "આલોચના : તેનો અર્થ છે આપણા ગુરુ સમક્ષ, કોઈપણ ભય કે સંકોચ વિના, આપણે જે ખોટું કૃત્ય કર્યું હોય તેની જેવી રીતે ઘટના બની હોય તેવી જ રીતે કબૂલાત કરવી.",
     },
     2: {
-      en: "Pratikraman :It means asking for forgiveness.",
+      en: "Pratikraman : It means asking for forgiveness.",
       hi: "प्रतिक्रमण : इसका अर्थ है क्षमा मांगना।",
       gj: "પ્રતિક્રમણ : તેનો અર્થ છે ક્ષમા માંગવી",
     },
@@ -204,7 +204,7 @@ var define2 = {
 /* define-3.html */
 var define3 = {
   title: {
-    en: "Why should we do Pratikraman?",
+    en: "Why should we perform Pratikraman?",
     hi: "हमें प्रतिक्रमण क्यों करना चाहिए?",
     gj: "આપણે પ્રતિક્રમણ શા માટે કરવું જોઈએ?",
   },
@@ -235,35 +235,35 @@ var define3 = {
 /* define-4.html */
 var define4 = {
   title: {
-    en: "When should we do Pratikraman?",
+    en: "When should we perform Pratikraman?",
     hi: "प्रतिक्रमण कब करना चाहिए?",
     gj: "પ્રતિક્રમણ ક્યારે કરવું જોઈએ?",
   },
   slides: {
     1: {
-      en: "Rai :It is performed in the morning to repent for sins committed during the night.",
-      hi: "राई: यह रात के दौरान किए गए पापों का पश्चाताप करने के लिए सुबह किया जाता है",
-      gj: "રાઈ: રાત્રિ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે સવારે કરવામાં આવે છે.",
+      en: "Rai : It is performed in the morning to repent for sins committed during the night.",
+      hi: "राई : यह रात के दौरान किए गए पापों का पश्चाताप करने के लिए सुबह किया जाता है",
+      gj: "રાઈ : રાત્રિ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે સવારે કરવામાં આવે છે.",
     },
     2: {
       en: "Devsi :  It is Performed in the evening to repent for sins committed during the day.",
-      hi: "देवसी: यह दिन के दौरान किए गए पापों का पश्चाताप करने के लिए शाम को किया जाता है",
-      gj: "દેવસી: દિવસ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે સાંજે કરવામાં આવે છે.",
+      hi: "देवसी : यह दिन के दौरान किए गए पापों का पश्चाताप करने के लिए शाम को किया जाता है",
+      gj: "દેવસી : દિવસ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે સાંજે કરવામાં આવે છે.",
     },
     3: {
       en: "Pakshik : It is performed on every Chaudas (14th day) to repent for sins committed during the previous 15 days. Those who are unable to perform Pratikraman daily should at least perform this Pratikraman.",
-      hi: "पाक्षिक: यह पिछले 15 दिनों के दौरान किए गए पापों का पश्चाताप करने के लिए प्रत्येक चौदस (14वीं तिथि) को किया जाता है। जो लोग प्रतिदिन प्रतिक्रमण करने में असमर्थ हैं, उन्हें कम से कम यह प्रतिक्रमण अवश्य करना चाहिए।",
-      gj: "પાક્ષિક: પાછલા ૧૫ દિવસ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે દરેક ચૌદસે (૧૪મી તિથિએ) આ પ્રતિક્રમણ કરવામાં આવે છે. જેઓ દરરોજ પ્રતિક્રમણ કરી શકતા નથી, તેઓએ ઓછામાં ઓછું આ પ્રતિક્રમણ તો કરવું જ જોઈએ.",
+      hi: "पाक्षिक : यह पिछले 15 दिनों के दौरान किए गए पापों का पश्चाताप करने के लिए प्रत्येक चौदस (14वीं तिथि) को किया जाता है। जो लोग प्रतिदिन प्रतिक्रमण करने में असमर्थ हैं, उन्हें कम से कम यह प्रतिक्रमण अवश्य करना चाहिए।",
+      gj: "પાક્ષિક : પાછલા ૧૫ દિવસ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે દરેક ચૌદસે (૧૪મી તિથિએ) આ પ્રતિક્રમણ કરવામાં આવે છે. જેઓ દરરોજ પ્રતિક્રમણ કરી શકતા નથી, તેઓએ ઓછામાં ઓછું આ પ્રતિક્રમણ તો કરવું જ જોઈએ.",
     },
     4: {
-      en: "Chaumasik :It is performed on (1) Kartik Sud 14, (2) Falgun Sud 14, and (3) Ashadh Sud 14 to repent for sins committed during the previous four months.",
+      en: "Chaumasik : It is performed on (1) Kartik Sud 14, (2) Falgun Sud 14, and (3) Ashadh Sud 14 to repent for sins committed during the previous four months.",
       hi: "चौमासिक : यह पिछले चार महीनों के दौरान किए गए पापों का पश्चाताप करने के लिए (1) कार्तिक सुद 14, (2) फाल्गुन सुद 14 और (3) आषाढ़ सुद 14 को किया जाता है।",
       gj: "ચૌમાસિક : છેલ્લા ચાર મહિના દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે (1) કારતક સુદ 14, (2) ફાગણ સુદ 14 અને (3) અષાઢ સુદ 14 ના રોજ આ પ્રતિક્રમણ કરવામાં આવે છે.",
     },
     5: {
       en: "Samvatsari : It is performed once a year on Bhadarva Sud 4 (Samvatsari) to repent for sins committed during the previous year. Everyone must perform this Pratikraman, even if they are unable to perform daily, Pakshik or Chaumasik Pratikraman.",
-      hi: "संवत्सरी: यह पिछले एक वर्ष के दौरान किए गए पापों का पश्चाताप करने के लिए वर्ष में एक बार भादरवा सुद 4 (संवत्सरी) को किया जाता है। प्रतिदिन, पाक्षिक या चौमासिक प्रतिक्रमण करने में असमर्थ होने पर भी प्रत्येक व्यक्ति के लिए यह प्रतिक्रमण करना आवश्यक है।",
-      gj: "સંવત્સરી: પાછલા એક વર્ષ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે વર્ષમાં એક વાર ભાદરવા સુદ ૪ (સંવત્સરી) ના રોજ આ પ્રતિક્રમણ કરવામાં આવે છે. દૈનિક, પાક્ષિક કે ચૌમાસિક પ્રતિક્રમણ ન કરી શકતા હોઈએ તો પણ દરેક વ્યક્તિએ આ પ્રતિક્રમણ કરવું આવશ્યક છે.",
+      hi: "संवत्सरी : यह पिछले एक वर्ष के दौरान किए गए पापों का पश्चाताप करने के लिए वर्ष में एक बार भादरवा सुद 4 (संवत्सरी) को किया जाता है। प्रतिदिन, पाक्षिक या चौमासिक प्रतिक्रमण करने में असमर्थ होने पर भी प्रत्येक व्यक्ति के लिए यह प्रतिक्रमण करना आवश्यक है।",
+      gj: "સંવત્સરી : પાછલા એક વર્ષ દરમિયાન કરેલાં પાપોનો પસ્તાવો કરવા માટે વર્ષમાં એક વાર ભાદરવા સુદ ૪ (સંવત્સરી) ના રોજ આ પ્રતિક્રમણ કરવામાં આવે છે. દૈનિક, પાક્ષિક કે ચૌમાસિક પ્રતિક્રમણ ન કરી શકતા હોઈએ તો પણ દરેક વ્યક્તિએ આ પ્રતિક્રમણ કરવું આવશ્યક છે.",
     },
   },
 };
@@ -271,7 +271,7 @@ var define4 = {
 /* define-5.html */
 var define5 = {
   title: {
-    en: "Where should we do Pratikraman ?",
+    en: "Where should we perform Pratikraman ?",
     hi: "प्रतिक्रमण कहाँ करना चाहिए?",
     gj: "પ્રતિક્રમણ ક્યાં કરવું જોઈએ ?",
   },
@@ -308,7 +308,7 @@ var define6 = {
 /* define-7.html */
 var define7 = {
   title: {
-    en: "How to perform Pratikraman ?",
+    en: "How should we perform Pratikraman?",
     hi: "प्रतिक्रमण कैसे करें?",
     gj: "પ્રતિક્રમણ કેવી રીતે કરવું ?",
   },
@@ -492,9 +492,9 @@ var exceptions = {
   },
   slides: {
     1: {
-      en: "Manglik Pratikramana is also performed by Sadhu - Sadhviji on the day of their Vihar",
-      hi: "साधु-साध्वीजी द्वारा अपने विहार के दिन भी मांगलिक प्रतिक्रमण किया जाता है।",
-      gj: "સાધુ - સાધ્વીજી દ્વારા તેમના વિહારના દિવસે પણ માંગલિક પ્રતિક્રમણ કરવામાં આવે છે",
+      en: "Manglik Pratikramana is also performed by Sadhu - Sadhviji Bhgwant on the day of their Vihar",
+      hi: "साधु-साध्वीजी भगवंत द्वारा अपने विहार के दिन भी मांगलिक प्रतिक्रमण किया जाता है।",
+      gj: "સાધુ - સાધ્વીજી ભગવંત દ્વારા તેમના વિહારના દિવસે પણ માંગલિક પ્રતિક્રમણ કરવામાં આવે છે",
     },
     2: {
       en: "The Manglik Pratikraman Vidhi differs slightly from the Devsi Pratikraman Vidhi: Kallāṇa Kandam Sutra is recited instead of Thoy, Santikaram Sutra is recited instead of Stavan, and Mannah Jinanam Sutra is recited instead of Sajjay.",
@@ -507,9 +507,9 @@ var exceptions = {
       gj: "આઠમના દિવસે દેવસી પ્રતિક્રમણમાં થોય તરીકે સંસાર દાવાનલ સૂત્ર બોલવામાં આવે છે.",
     },
     4: {
-      en: "Note: In Devsi Pratikraman, females recite the Navkar Mantra instead of the Namorhat Sutra and the three verses of Sansar-Davanal Stuti instead of the Namostu Vardhamanaya Sutra.",
-      hi: "ध्यान दें: देवसी प्रतिक्रमण में महिलाएँ नमोर्हत सूत्र के स्थान पर नवकार मंत्र और नमोस्तु वर्धमानाय सूत्र के स्थान पर संसार दावानल स्तुति की तीन गाथाएँ बोलती हैं।",
-      gj: "નોંધ: દેવસી પ્રતિક્રમણમાં સ્ત્રીઓ નમોર્હત સૂત્રને બદલે નવકાર મંત્ર અને નમોસ્તુ વર્ધમાનાય સૂત્રને બદલે સંસાર દાવાનલ સ્તુતિની ત્રણ ગાથાઓ બોલે છે.",
+      en: "Note : In Devsi Pratikraman, females recite the Navkar Mantra instead of the Namorhat Sutra and the three verses of Sansar-Davanal Stuti instead of the Namostu Vardhamanaya Sutra.",
+      hi: "ध्यान दें : देवसी प्रतिक्रमण में महिलाएँ नमोऽर्हत सूत्र के स्थान पर नवकार मंत्र और नमोस्तु वर्धमानाय सूत्र के स्थान पर संसार दावानल स्तुति की तीन गाथाएँ बोलती हैं।",
+      gj: "નોંધ : દેવસી પ્રતિક્રમણમાં સ્ત્રીઓ નમોઽર્હત સૂત્રને બદલે નવકાર મંત્ર અને નમોસ્તુ વર્ધમાનાય સૂત્રને બદલે સંસાર દાવાનલ સ્તુતિની ત્રણ ગાથાઓ બોલે છે.",
     },
     5: {
       en: "Females recite Kamaldal Stuti, whereas males recite Suadevyay Stuti in Devsi Pratikraman.",
