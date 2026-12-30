@@ -1,5 +1,6 @@
 /*
  * data.js - page text in English (en), Hindi (hi) and Gujarati (gj), page by page.
+ * The code at the bottom of this file fills every [data-text] element of the pages from these values.
  * Copied as it is from "Pratikraman - part 1 (E_H_G).docx" and "Pratikraman - Part 2 (E_H_G).docx".
  */
 
@@ -518,3 +519,60 @@ var exceptions = {
     },
   },
 };
+
+/* pranam.html and the Pranam button */
+var pranamPage = {
+  title: { en: "Pranam", hi: "प्रणाम", gj: "પ્રણામ" },
+  home: { en: "HOME", hi: "होम", gj: "હોમ" },
+};
+
+/*
+ * Puts the text above into the page. An element with data-text="define1.slides.2" has its
+ * .english / .hindi / .gujrati spans filled with en / hi / gj.
+ * data-part="1/2" shows one line of a text broken over two lines (data-split="paren" breaks at "("),
+ * data-prefix adds the number before it, data-cut="dash" drops everything from " - ".
+ */
+(function () {
+  var languages = { english: "en", hindi: "hi", gujrati: "gj" };
+
+  function lines(text, count, paren) {
+    if (paren) {
+      var at = text.indexOf("(");
+      return at < 0 ? [text, ""] : [text.slice(0, at).trim(), text.slice(at)];
+    }
+    if (count < 2) {
+      return [text];
+    }
+    var words = text.split(/\s+/);
+    var best = [text, ""];
+    for (var i = 1; i < words.length; i++) {
+      var pair = [words.slice(0, i).join(" "), words.slice(i).join(" ")];
+      if (Math.max(pair[0].length, pair[1].length) < Math.max(best[0].length, best[1].length)) {
+        best = pair;
+      }
+    }
+    return best;
+  }
+
+  document.querySelectorAll("[data-text]").forEach(function (el) {
+    var entry = el.getAttribute("data-text").split(".").reduce(function (node, key) {
+      return node && node[key];
+    }, window);
+    if (!entry) {
+      return;
+    }
+    var part = (el.getAttribute("data-part") || "1/1").split("/");
+    Object.keys(languages).forEach(function (name) {
+      var span = el.querySelector(":scope > ." + name);
+      var text = entry[languages[name]];
+      if (!span || !text) {
+        return;
+      }
+      if (el.getAttribute("data-cut") === "dash") {
+        text = text.split(/\s[-\u2013]\s/)[0];
+      }
+      text = lines(text, Number(part[1]), el.getAttribute("data-split") === "paren")[part[0] - 1];
+      span.textContent = (el.getAttribute("data-prefix") || "") + text;
+    });
+  });
+})();
